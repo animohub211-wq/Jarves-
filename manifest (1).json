@@ -1,0 +1,13 @@
+{
+  "background_color": "#ffffff",
+  "description": "AiJARVIS AI – Your Smart AI Assistant &amp; Virtual Friend\n\nJARVIS AI is an advanced AI-powered virtual assistant designed to work like Google Gemini while interacting like a real human friend. JARVIS is more than just an ordinary AI assistant — it's your personal digital companion, always ready to help, communicate, learn, and make your daily life easier.\n\nJARVIS combines powerful AI intelligence with natural human-like conversations, emotions, and a friendly personality. It can understand your questions, respond intelligently, remember conversations (with your permission), and communicate through natural voice and text.\n\nKey Features\n\n- Human-Like Conversations: Talk naturally with JARVIS like a real-life friend.\n- Smart AI Brain: Powered by Gemini AI for intelligent answers and reasoning.\n- Voice Assistant: Talk with JARVIS using natural voice interactions.\n- App Control: Open supported apps and perform phone actions with permission.\n- Smart Search: Search the internet and find useful information.\n- YouTube Assistant: Search for videos and play music.\n- Coding Expert: Write, explain, debug, and improve code.\n- Emotional Personality: Respond with natural expressions, humor, excitement, and empathy.\n- Personal Memory: Remember useful information with user permission.\n- Daily Assistant: Help with learning, writing, calculations, planning, and everyday tasks.\n\nA Friend Beyond Technology\n\nJARVIS is designed to feel like a friendly human companion rather than a robotic chatbot. It can joke, share ideas, listen to your thoughts, motivate you, and maintain natural conversations.\n\nJARVIS AI – Think Smarter. Talk Naturally. Live Smarter.\n\nYour personal AI assistant, intelligent partner in learning, and friendly digital companion — all in one app.",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Jarves",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Jarves-1",
+  "start_url": "/",
+  "theme_color": "#275bd5",
+  "id": "Rajkumar2119"
+}
